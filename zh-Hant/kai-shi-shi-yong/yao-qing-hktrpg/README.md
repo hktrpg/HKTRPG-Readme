@@ -19,4 +19,4 @@ description: 如何使用HKTRPG
 * [Line 邀請連結](http://line.hktrpg.com/)
 * [網頁版 邀請連結](https://rollbot.hktrpg.com)
 * [Plurk 邀請連結](http://plurk.hktrpg.com/)
-* [Whatsapp 邀請連結](http://whatsapp.hktrpg.com/)
+* Whatsapp 邀請連結 (暫停服務中)
